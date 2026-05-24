@@ -1,24 +1,24 @@
-# Josue Varela | Full-Stack Developer 🌿
-**Founder of Castelia Studio | Based in Costa Rica, Building for the World**
+# Hi, I'm Josue Varela 👋
 
-I don't just write code; I architect scalable, high-performance web applications that drive business growth. My focus is on delivering clean, maintainable architecture with a premium aesthetic and enterprise-level security.
+### Full-Stack Software Architect | React & Node.js Specialist
 
-### 🛠️ Technical Stack
-- **Frontend:** React.js, JavaScript (ES6+), Tailwind CSS
-- **Backend:** Node.js, Express.js, RESTful APIs
-- **Database:** MongoDB, SQL
-- **Tools & Cloud:** Git, GitHub, Cloudinary, JWT Security
+I specialize in engineering high-performance applications that bridge complex business logic with sub-second user experiences. I don't just write code; I design decoupled, scalable systems focused on structural data integrity, secure authentication pipelines, and optimized cloud architectures.
 
-### 💼 Freelance Services & Expertise
-- **Custom Web Development:** From high-end UI/UX concepts to full production deployment.
-- **Backend Infrastructure:** Robust, secure, and scalable server-side logic.
-- **Database Design:** Optimized data structures for maximum performance.
-- **Specialty:** Premium Management Systems and Real Estate Platforms.
+## 🏗️ Architectural Philosophy
+**Code is not just logic; it is the infrastructure of a business.**
+My focus is on eliminating system latency, securing enterprise data, and ensuring that every component—from the backend API to the frontend state—works in synchronized harmony.
 
-### 🎯 My Philosophy
-Efficiency, clean code, and global standards. Every project under the **Castelia Studio** brand is an opportunity to deliver excellence and exceed client expectations.
+## 💻 Core Tech Stack
+- **Frontend Architecture:** React.js, Tailwind CSS, Zustand (Advanced State Management).
+- **Backend Engineering:** Node.js, Express, RESTful APIs, JWT Authentication, RBAC.
+- **Database & Data Modeling:** MongoDB, PostgreSQL.
+- **DevOps & Deployment:** CI/CD workflows, Vercel, Render, Git/GitHub.
 
-### 📫 Get in touch
-Let's build something exceptional.
+## 🚀 Featured Architecture
+### [Castelia Estate Platform]
+I engineered this decoupled, full-stack SaaS platform from the ground up to solve critical industry performance and security bottlenecks. 
+- **Highlights:** Built a custom Safe Payload Unwrapper, implemented Zustand for unified state persistence, and engineered a secure administrative suite protected by structural DOM extraction.
+
+## 📫 Let's Connect
+- **LinkedIn:** www.linkedin.com/in/josue-varela-99b887406
 - **Email:** josue.varela.dev@gmail.com
-- **Location:** San José, Costa Rica (Available for International Projects)
